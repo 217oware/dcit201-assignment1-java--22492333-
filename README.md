@@ -137,4 +137,4 @@ the last command runs the exact program you need.
 
 
 AI STATEMENT
-Yes I used AI tolls in this assignment. I used them to check for errors, to compile code and to check whether the it was running properly.I also used them to explain the concepts used in this assignment.
+Yes I used AI tools in this assignment. I used them to check for errors, to compile code and to check whether the it was running properly.I also used them to explain the concepts used in this assignment.
